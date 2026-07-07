@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "fabzoom",
+	"version": "${version}",
+	"name": "FabZoom",
+	"description": "A lightweight client-side zoom mod. Hold 'C' to zoom!",
+	"authors": [
+		"aussie"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/simplezoom"
+	},
+	"license": "MIT",
+	"icon": "assets/fabzoom/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.aussie.SimpleZoomClient"
+		]
+	},
+	"mixins": [
+		"simplezoom.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
